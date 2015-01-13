@@ -1,4 +1,3 @@
-Welcome to the slingshot wiki!
 
 Automated Linux Package Installer for CentOS 7
 
